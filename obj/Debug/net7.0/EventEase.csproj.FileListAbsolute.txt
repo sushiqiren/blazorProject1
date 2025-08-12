@@ -35,3 +35,5 @@ D:\C#learning\BlazorProject\EventEase\obj\Debug\net7.0\EventEase.genruntimeconfi
 D:\C#learning\BlazorProject\EventEase\obj\Debug\net7.0\ref\EventEase.dll
 D:\C#learning\BlazorProject\EventEase\obj\Debug\net7.0\scopedcss\Components\AttendanceTracker.razor.rz.scp.css
 D:\C#learning\BlazorProject\EventEase\obj\Debug\net7.0\scopedcss\Pages\Dashboard.razor.rz.scp.css
+D:\C#learning\BlazorProject\EventEase\obj\Debug\net7.0\EventEase.sourcelink.json
+D:\C#learning\BlazorProject\EventEase\obj\Debug\net7.0\scopedcss\Pages\Test.razor.rz.scp.css
