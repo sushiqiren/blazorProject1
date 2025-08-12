@@ -1,0 +1,135 @@
+.events-page[b-egb5bcp48o] {
+    padding: 2rem 0;
+}
+
+.page-header[b-egb5bcp48o] {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.page-title[b-egb5bcp48o] {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #212529;
+    margin-bottom: 0.5rem;
+}
+
+.page-subtitle[b-egb5bcp48o] {
+    font-size: 1.125rem;
+    color: #6c757d;
+    margin-bottom: 0;
+}
+
+.search-section[b-egb5bcp48o] {
+    margin-bottom: 3rem;
+}
+
+.search-box[b-egb5bcp48o] {
+    display: flex;
+    gap: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.search-input[b-egb5bcp48o] {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.search-input:focus[b-egb5bcp48o] {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+.search-btn[b-egb5bcp48o] {
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    white-space: nowrap;
+}
+
+.loading-container[b-egb5bcp48o] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 0;
+}
+
+.loading-text[b-egb5bcp48o] {
+    margin-top: 1rem;
+    color: #6c757d;
+    font-size: 1.125rem;
+}
+
+.events-grid[b-egb5bcp48o] {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.event-card-container[b-egb5bcp48o] {
+    height: 100%;
+}
+
+.no-events[b-egb5bcp48o] {
+    text-align: center;
+    padding: 4rem 2rem;
+    color: #6c757d;
+}
+
+.no-events-icon[b-egb5bcp48o] {
+    font-size: 4rem;
+    margin-bottom: 1.5rem;
+    color: #dee2e6;
+}
+
+.no-events h3[b-egb5bcp48o] {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #495057;
+}
+
+.no-events p[b-egb5bcp48o] {
+    font-size: 1.125rem;
+    margin-bottom: 2rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .events-page[b-egb5bcp48o] {
+        padding: 1rem 0;
+    }
+    
+    .page-title[b-egb5bcp48o] {
+        font-size: 2rem;
+    }
+    
+    .search-box[b-egb5bcp48o] {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .search-btn[b-egb5bcp48o] {
+        justify-content: center;
+    }
+    
+    .events-grid[b-egb5bcp48o] {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-top: 1.5rem;
+    }
+    
+    .no-events[b-egb5bcp48o] {
+        padding: 3rem 1rem;
+    }
+}
